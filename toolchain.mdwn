@@ -31,3 +31,4 @@ for GNU/Linux.
 ---
 
   * [[cross-gnu]]
+  * [[Building a Cross Toolchain From Scratch|cross-gnu-from-scratch]]
