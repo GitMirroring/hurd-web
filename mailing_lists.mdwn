@@ -76,8 +76,7 @@ everyone is free to subscribe to this read-only list.
 <help-hurd@gnu.org>  
 <http://lists.gnu.org/mailman/listinfo/help-hurd>
 
-Hurd-specific questions, for users of the Hurd.  If you need help with [[*using
-the Hurd*|hurd/running]], please ask on this list.
+This list is not really used any more, better use bug-hurd mentioned above.
 
 <a name="web-hurd"></a>
 ## web-hurd
