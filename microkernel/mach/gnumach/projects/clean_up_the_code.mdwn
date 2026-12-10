@@ -50,10 +50,6 @@ further files (also exported ones) that serve no real value, but are being
     Copyright violation?  Currently unused, but could be used in principle (or
     be rewritten, to avoid the copyright oddity).
 
-* [[!source_gnumach-1-branch ddb/tr.h]]
-
-    Copyright violation.  Unused.  Remove.
-
 * [[!source_gnumach-1-branch device/dev_master.h]]
 
     Might be usable for SMP?  Remove otherwise.
